@@ -1,0 +1,5 @@
+git clone https://github.com/atanakornsu69-bot/lap01-69114540567.git
+git status
+git add .
+git commit -m "Update main.py and add notes"
+git push
